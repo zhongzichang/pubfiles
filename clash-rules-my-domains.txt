@@ -17,6 +17,8 @@ payload:
   - '+.langfuse.com'
   - '+.launchpad.net'
   - '+.launchpadcontent.net'
+  - 'k7token.com'
+  - '+.k7token.com'
   - '+.obsidian.md'
   - '+.okx.com'
   - '+.redstone.finance'
