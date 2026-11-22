@@ -10,6 +10,7 @@ payload:
   - '+.ar-io.net'
   - '+.audio.com'
   - '+.browserstack.com'
+  - '+.bscdnweb.com'
   - 'discord.gg'
   - '+.duckdns.org'
   - '+.getmonero.org'
