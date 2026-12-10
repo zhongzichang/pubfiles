@@ -1,6 +1,8 @@
 payload:
   - 'gost.run'
   - '+.aicoin.com'
+  - 'aihubmix.com'
+  - '+.aihubmix.com'
   - '+.alchemy.com'
   - '+.alpinelinux.org'
   - '+.ao-testnet.xyz'
