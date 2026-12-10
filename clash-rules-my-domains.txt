@@ -13,6 +13,8 @@ payload:
   - '+.audio.com'
   - '+.browserstack.com'
   - '+.bscdnweb.com'
+  - 'claude.ai'
+  - '+.claude.ai'
   - 'discord.gg'
   - '+.duckdns.org'
   - '+.getmonero.org'
