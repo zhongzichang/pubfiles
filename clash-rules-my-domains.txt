@@ -17,6 +17,7 @@ payload:
   - '+.claude.ai'
   - 'discord.gg'
   - '+.duckdns.org'
+  - '+.forward.computer'
   - '+.getmonero.org'
   - '+.grafana.com'
   - '+.langfuse.com'
