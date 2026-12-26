@@ -27,6 +27,7 @@ payload:
   - '+.k7token.com'
   - '+.obsidian.md'
   - '+.okx.com'
+  - '+.poe.com'
   - '+.redstone.finance'
   - '+.requestly.io'
   - '+.viewblock.io'
