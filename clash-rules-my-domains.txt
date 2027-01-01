@@ -11,6 +11,7 @@ payload:
   - '+.arweavehub.com'
   - '+.ar-io.net'
   - '+.audio.com'
+  - '+.bitpay.com'
   - '+.browserstack.com'
   - '+.bscdnweb.com'
   - 'claude.ai'
